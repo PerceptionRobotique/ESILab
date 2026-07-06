@@ -60,3 +60,30 @@ Voir THIRD_PARTY_LICENSES.txt pour tous les détails.
 Cette application utilise Qt et FFmpeg sous la licence LGPL.
 
 Les utilisateurs sont autorisés à remplacer ou modifier ces bibliothèques et à relier à nouveau l’application en conséquence, comme l’exige la LGPL.
+
+## Citation
+Si vous utilisez **ESILab** pour vos travaux de recherche, merci de citer la publication suivante :
+
+> El Mustapha Mouaddib, Jordan Caracotte, Dorian Kempf, Noël Villette, and Thibault Potin. **ESILab: An efficient software for immersion and exploitation of large point clouds**. In *Digital Heritage (DH) World Congress*, Siena, Italy, September 2025. The Eurographics Association. https://doi.org/10.2312/dh.20253342
+
+### BibTeX
+
+```bibtex
+@inproceedings{mouaddib:hal-05298595,
+  title = {ESILab: An efficient software for immersion and exploitation of large point clouds},
+  author = {Mouaddib, El Mustapha and Caracotte, Jordan and Kempf, Dorian and Villette, No{\"e}l and Potin, Thibault},
+  booktitle = {Digital Heritage (DH) World Congress},
+  address = {Siena, Italy},
+  organization = {Università di Siena},
+  publisher = {The Eurographics Association},
+  year = {2025},
+  month = sep,
+  doi = {10.2312/dh.20253342},
+  url = {https://hal.science/hal-05298595},
+  keywords = {Point cloud exploitation, 3D Visualisation, Point cloud immersion},
+  hal_id = {hal-05298595}
+}
+```
+
+La publication est également disponible sur HAL :
+https://hal.science/hal-05298595
