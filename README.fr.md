@@ -50,6 +50,7 @@ Ce logiciel utilise les composants tiers suivants :
 - FFmpeg (LGPL)
 - GLM (licence MIT)
 - XInput (API système Windows)
+- OpenXR (Apache License 2.0)
 
 Ces composants sont soumis à leurs propres licences.
 

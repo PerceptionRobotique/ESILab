@@ -57,3 +57,17 @@ This software uses the XInput API provided by Microsoft Windows.
 XInput is part of the Windows operating system / DirectX SDK.
 
 No third-party redistribution license applies.
+
+------------------------------------------------------------
+OpenXR (Khronos Group)
+------------------------------------------------------------
+
+This software uses the OpenXR API and loader.
+
+OpenXR is licensed under the Apache License 2.0.
+
+OpenXR source code:
+https://github.com/KhronosGroup/OpenXR-SDK
+
+Full license text (Apache License 2.0):
+https://www.apache.org/licenses/LICENSE-2.0

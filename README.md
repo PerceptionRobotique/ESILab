@@ -48,6 +48,7 @@ This software uses the following third-party components:
 - FFmpeg (LGPL)
 - GLM (MIT license)
 - XInput (Windows system API)
+- OpenXR (Apache License 2.0)
 
 These components are subject to their own licenses.
 
